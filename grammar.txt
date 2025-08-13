@@ -1,0 +1,12 @@
+P -> L
+L -> S|SL
+S ->W|A
+W ->'WHILE' C 'DO' L 'END'
+A -> id '=' E
+C -> E R E
+R -> '>' | '<' | '==' | '!='
+E -> T | T '+' E | T '-' E
+T -> F | F '*' T | F '/' T
+F -> id | num | '(' E ')'
+id -> [a-zA-Z][a-zA-Z0-9]*
+num -> [0-9]+
